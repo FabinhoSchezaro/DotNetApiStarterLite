@@ -1,0 +1,30 @@
+# .NET / build
+bin/
+obj/
+out/
+publish/
+
+# Visual Studio / Rider
+.vs/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Segredos e config local — NUNCA commitar valores reais
+appsettings.Development.json
+appsettings.*.Development.json
+*.env
+.env
+secrets.json
+
+# Pacotes / restore local
+*.nupkg
+*.snupkg
+.nuget/
+
+# SO / editores
+.DS_Store
+Thumbs.db
+*.log
