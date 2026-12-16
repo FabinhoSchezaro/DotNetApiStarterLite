@@ -1,7 +1,7 @@
 using Application.Abstractions.Persistence;
 using Application.Features.Products.Commands;
 using Application.Features.Products.Dtos;
-using MediatR;
+using Application.Abstractions.Messaging;
 
 namespace Application.Features.Products.Handlers;
 

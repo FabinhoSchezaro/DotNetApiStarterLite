@@ -2,7 +2,7 @@ using Application.Abstractions.Persistence;
 using Application.Features.Products.Commands;
 using Application.Features.Products.Dtos;
 using FluentValidation;
-using MediatR;
+using Application.Abstractions.Messaging;
 using Shared.Results;
 
 namespace Application.Features.Products.Handlers;

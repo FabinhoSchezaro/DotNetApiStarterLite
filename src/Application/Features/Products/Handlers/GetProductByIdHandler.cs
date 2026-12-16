@@ -1,4 +1,4 @@
-using MediatR;
+using Application.Abstractions.Messaging;
 using Application.Features.Products.Dtos;
 using Application.Abstractions.Persistence;
 using Application.Features.Products.Queries;

@@ -1,10 +1,10 @@
 # DotNetApiStarter Lite — Starter de API .NET 10 (versão gratuita)
 
-Versão **gratuita e limitada** do DotNetApiStarter: uma API REST em **.NET 10** com Clean Architecture, autenticação JWT, CQRS com MediatR, Dapper + PostgreSQL e um CRUD de exemplo paginado.
+Versão **gratuita e limitada** do DotNetApiStarter: uma API REST em **.NET 10** com Clean Architecture, autenticação JWT, CQRS com dispatcher próprio (sem biblioteca externa de mediator, sem dependência paga nem chave de licença), Dapper + PostgreSQL e um CRUD de exemplo paginado.
 
 Ela existe para você rodar, ler o código e sentir a organização do projeto antes de decidir pela versão completa. A base é a mesma; os recursos avançados de produção ficam na completa — veja a comparação abaixo.
 
-> **O que esta versão NÃO inclui:** Outbox Pattern, pipeline de behaviors do MediatR (transação, retry, logging), auditoria, soft delete, testes unitários, frontend Angular, dashboard, cadastro de usuário via API e migrations/scripts SQL prontos.
+> **O que esta versão NÃO inclui:** Outbox Pattern, pipeline de behaviors (logging, validação, retry, transação), auditoria, soft delete, testes unitários, frontend Angular, dashboard, cadastro de usuário via API e migrations/scripts SQL prontos.
 
 ## Lite x Completa
 
@@ -17,7 +17,7 @@ Ela existe para você rodar, ler o código e sentir a organização do projeto a
 | Padrão de erro (`400` por campo, `404`, `500` sem vazar detalhe) | ✅ | ✅ |
 | Swagger com Bearer + CORS configurável para o frontend | ✅ | ✅ |
 | Outbox transacional (evento salvo junto com a escrita, com retry) | ❌ | ✅ |
-| Pipeline MediatR: transação, retry Polly só em consultas, logging com tempo | ❌ | ✅ |
+| Pipeline de behaviors: logging, validação, retry Polly só em consultas, transação | ❌ | ✅ |
 | Auditoria quem/quando (`CreatedBy`/`UpdatedBy`/`DeletedBy`) | ❌ | ✅ |
 | Soft delete (exclusão lógica recuperável) | ❌ | ✅ |
 | Suíte de testes unitários da regra de negócio | ❌ | ✅ |
@@ -31,7 +31,7 @@ Na lite, a exclusão de produto é definitiva (DELETE físico) e não há regist
 | Camada | Tecnologia |
 | --- | --- |
 | API | ASP.NET Core 10, Controllers, Swagger (Swashbuckle) |
-| Aplicação | MediatR 12 (CQRS), FluentValidation 11 |
+| Aplicação | Dispatcher próprio (CQRS), FluentValidation 11 |
 | Domínio | Entidades simples (`Product`, `User`) |
 | Infraestrutura | Dapper 2, Npgsql 8 (PostgreSQL), BCrypt.Net-Next, Serilog, JWT Bearer |
 | Padrões | Clean Architecture, Result Pattern, Paginação |

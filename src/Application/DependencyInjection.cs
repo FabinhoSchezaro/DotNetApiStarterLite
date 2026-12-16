@@ -1,5 +1,5 @@
+using Application.Messaging;
 using FluentValidation;
-using MediatR;
 using Microsoft.Extensions.DependencyInjection;
 using System.Reflection;
 
@@ -11,7 +11,11 @@ public static class DependencyInjection
     {
         var assembly = Assembly.GetExecutingAssembly();
 
-        services.AddMediatR(cfg => cfg.RegisterServicesFromAssembly(assembly));
+        // Dispatcher próprio (sem biblioteca externa): registra handlers por
+        // varredura do assembly. Nesta versão lite não há behaviors de
+        // pipeline (logging/validação/transação/retry são da versão completa);
+        // a validação de entrada é feita nos handlers/endpoints.
+        services.AddDispatcher(assembly);
         services.AddValidatorsFromAssembly(assembly);
 
         return services;

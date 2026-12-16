@@ -1,5 +1,5 @@
 using FluentValidation;
-using MediatR;
+using Application.Abstractions.Messaging;
 using Application.Abstractions.Persistence;
 using Application.Abstractions.Security;
 using Application.Features.Auth.Commands;

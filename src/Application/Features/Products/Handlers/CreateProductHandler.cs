@@ -3,7 +3,7 @@ using Application.Features.Products.Commands;
 using Application.Features.Products.Dtos;
 using Domain.Entities;
 using FluentValidation;
-using MediatR;
+using Application.Abstractions.Messaging;
 
 namespace Application.Features.Products.Handlers;
 
