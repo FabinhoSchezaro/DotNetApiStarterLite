@@ -17,7 +17,7 @@ Ela existe para você rodar, ler o código e sentir a organização do projeto a
 | Padrão de erro (`400` por campo, `404`, `500` sem vazar detalhe) | ✅ | ✅ |
 | Swagger com Bearer + CORS configurável para o frontend | ✅ | ✅ |
 | Outbox transacional (evento salvo junto com a escrita, com retry) | ❌ | ✅ |
-| Pipeline de behaviors: logging, validação, retry Polly só em consultas, transação | ❌ | ✅ |
+| Pipeline de behaviors: logging, validação, retry próprio que entende Postgres só em consultas (sem dependência paga), transação | ❌ | ✅ |
 | Auditoria quem/quando (`CreatedBy`/`UpdatedBy`/`DeletedBy`) | ❌ | ✅ |
 | Soft delete (exclusão lógica recuperável) | ❌ | ✅ |
 | Suíte de testes unitários da regra de negócio | ❌ | ✅ |
